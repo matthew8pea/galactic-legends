@@ -1,0 +1,113 @@
+{
+  "report": "Playtest log",
+  "about": "Everything the playtest extension noticed during one playtest. Times are ISO, plus minutes from the start. Bugs and notes have their own files in this folder, named in \"file\".",
+  "startedAt": "2026-11-08T13:50:53.264Z",
+  "endedAt": "2026-11-08T13:51:01.739Z",
+  "minutes": 0.1,
+  "page": {
+    "title": "(154) YouTube",
+    "url": "https://www.youtube.com/"
+  },
+  "gameFiles": null,
+  "howItWent": {
+    "text": "youtube",
+    "mood": "Rough"
+  },
+  "counts": {
+    "bug": 0,
+    "error": 0,
+    "mark": 0,
+    "note": 0,
+    "warning": 0
+  },
+  "recording": {
+    "parts": [
+      {
+        "bytes": 400741,
+        "endedAt": 1794145861595,
+        "error": null,
+        "file": "08-50-53 playtest video part 1.mp4",
+        "index": 1,
+        "minutes": 0.1,
+        "startedAt": 1794145853303
+      }
+    ],
+    "format": "video/mp4;codecs=avc1.42E01F",
+    "note": "Each part is about 10 minutes, 1280x720 at up to 30 frames a second, no sound. videoTime on an event says where to look."
+  },
+  "errors": [],
+  "events": [
+    {
+      "type": "start",
+      "at": "2026-11-08T13:50:53.264Z",
+      "minute": 0
+    },
+    {
+      "text": "Screen recording started",
+      "type": "recording",
+      "at": "2026-11-08T13:50:53.303Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:00",
+        "file": "08-50-53 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#mainMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#mainMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T13:50:53.336Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:00",
+        "file": "08-50-53 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#mainMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#mainMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T13:50:53.336Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:00",
+        "file": "08-50-53 playtest video part 1.mp4"
+      }
+    },
+    {
+      "text": "Screen recording stopped at the end of the playtest",
+      "type": "recording",
+      "at": "2026-11-08T13:51:01.734Z",
+      "minute": 0.1,
+      "videoTime": {
+        "part": 1,
+        "at": "00:08",
+        "file": null
+      }
+    },
+    {
+      "type": "end",
+      "at": "2026-11-08T13:51:01.739Z",
+      "minute": 0.1
+    }
+  ]
+}

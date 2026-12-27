@@ -1,0 +1,1023 @@
+{
+  "report": "Playtest log",
+  "about": "Everything the playtest extension noticed during one playtest. Times are ISO, plus minutes from the start. Bugs and notes have their own files in this folder, named in \"file\".",
+  "startedAt": "2026-11-08T12:47:09.122Z",
+  "endedAt": "2026-11-08T13:00:55.419Z",
+  "minutes": 13.8,
+  "page": {
+    "title": "Galactic Legends",
+    "url": "file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/index.html"
+  },
+  "gameFiles": {
+    "end-event.js": "10",
+    "game.js": "147",
+    "sprite-kit.js": "24",
+    "starfight.js": "8",
+    "styles.css": "51"
+  },
+  "howItWent": {
+    "text": "it was good, i took a screenshot during it to show floating weapons before the game started",
+    "mood": "Good"
+  },
+  "counts": {
+    "bug": 0,
+    "error": 0,
+    "mark": 1,
+    "note": 0,
+    "warning": 1
+  },
+  "recording": {
+    "parts": [
+      {
+        "bytes": 82356894,
+        "endedAt": 1794142629270,
+        "error": null,
+        "file": "07-47-09 playtest video part 1.mp4",
+        "index": 1,
+        "minutes": 10,
+        "startedAt": 1794142029241
+      },
+      {
+        "bytes": 26814089,
+        "endedAt": 1794142855234,
+        "error": null,
+        "file": "07-47-09 playtest video part 2.mp4",
+        "index": 2,
+        "minutes": 3.8,
+        "startedAt": 1794142629254
+      }
+    ],
+    "format": "video/mp4;codecs=avc1.42E01F",
+    "note": "Each part is about 10 minutes, 1280x720 at up to 30 frames a second, no sound. videoTime on an event says where to look."
+  },
+  "errors": [
+    {
+      "level": "warn",
+      "message": "Doom Event QTE TypeError: Cannot read properties of null (reading 't')\n    at drawQte (file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/end-event.js?v=10:4821:21)\n    at frame (file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/end-event.js?v=10:481:19)",
+      "source": null,
+      "count": 1,
+      "firstAt": "2026-11-08T12:59:11.188Z",
+      "lastAt": "2026-11-08T12:59:11.188Z",
+      "stack": null
+    }
+  ],
+  "events": [
+    {
+      "type": "start",
+      "at": "2026-11-08T12:47:09.122Z",
+      "minute": 0
+    },
+    {
+      "text": "Screen recording started",
+      "type": "recording",
+      "at": "2026-11-08T12:47:09.240Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:00",
+        "file": null
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#splashMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:09.264Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:00",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#splashMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:09.296Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:00",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#splashMenu"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#mainMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#mainMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:11.263Z",
+      "minute": 0,
+      "videoTime": {
+        "part": 1,
+        "at": "00:02",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#mainMenu"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#opponentMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#opponentMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:13.263Z",
+      "minute": 0.1,
+      "videoTime": {
+        "part": 1,
+        "at": "00:04",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#opponentMenu"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:47:17.264Z",
+      "minute": 0.1,
+      "videoTime": {
+        "part": 1,
+        "at": "00:08",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "VICTORY ACHIEVED SERIES: 1 — 0 · DUO TIME 0:11 KILLS 2 HP LEFT 152 DAMAGE 474 HITS 25 ACCURACY 57% Next Round Return to Base",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:30.264Z",
+      "minute": 0.4,
+      "videoTime": {
+        "part": 1,
+        "at": "00:21",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:47:31.264Z",
+      "minute": 0.4,
+      "videoTime": {
+        "part": 1,
+        "at": "00:22",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "VICTORY ACHIEVED SERIES: 2 — 0 · DUO TIME 0:10 KILLS 2 HP LEFT 144 DAMAGE 462 HITS 23 ACCURACY 41% Next Round Return to Base",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:43.264Z",
+      "minute": 0.6,
+      "videoTime": {
+        "part": 1,
+        "at": "00:34",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:47:44.265Z",
+      "minute": 0.6,
+      "videoTime": {
+        "part": 1,
+        "at": "00:35",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "★ SERIES VICTORY ★ FINAL: 3 — 0 · DUO HOW THE SERIES WENT ROUND RESULT TIME DAMAGE ACCURACY HEALTH LEFT 1 Won 0:11 474 57% 152 2 Won 0:10 462 41% 144 3 Won 0:08 461 57% 170 1397 damage in all · faste…",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:54.264Z",
+      "minute": 0.8,
+      "videoTime": {
+        "part": 1,
+        "at": "00:45",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#splashMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:47:57.264Z",
+      "minute": 0.8,
+      "videoTime": {
+        "part": 1,
+        "at": "00:48",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#devMenuPanel"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu",
+        "#devMenuPanel"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:09.263Z",
+      "minute": 1,
+      "videoTime": {
+        "part": 1,
+        "at": "01:00",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#devMenuPanel"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#endEventWarning"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu",
+        "#endEventWarning"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:12.263Z",
+      "minute": 1.1,
+      "videoTime": {
+        "part": 1,
+        "at": "01:03",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#splashMenu",
+        "#endEventWarning"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:48:13.282Z",
+      "minute": 1.1,
+      "videoTime": {
+        "part": 1,
+        "at": "01:04",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#endEventPickOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#endEventPickOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:21.263Z",
+      "minute": 1.2,
+      "videoTime": {
+        "part": 1,
+        "at": "01:12",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#endEventPickOverlay"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#splashMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:23.264Z",
+      "minute": 1.2,
+      "videoTime": {
+        "part": 1,
+        "at": "01:14",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#settingsPanel"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu",
+        "#settingsPanel"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:25.264Z",
+      "minute": 1.3,
+      "videoTime": {
+        "part": 1,
+        "at": "01:16",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#devMenuPanel"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu",
+        "#settingsPanel",
+        "#devMenuPanel"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:27.267Z",
+      "minute": 1.3,
+      "videoTime": {
+        "part": 1,
+        "at": "01:18",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#settingsPanel",
+        "#devMenuPanel"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#endEventWarning"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu",
+        "#endEventWarning"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:28.267Z",
+      "minute": 1.3,
+      "videoTime": {
+        "part": 1,
+        "at": "01:19",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#splashMenu",
+        "#endEventWarning"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:48:29.265Z",
+      "minute": 1.3,
+      "videoTime": {
+        "part": 1,
+        "at": "01:20",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#endEventPickOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#endEventPickOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:48:44.278Z",
+      "minute": 1.6,
+      "videoTime": {
+        "part": 1,
+        "at": "01:35",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#endEventPickOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:49:04.265Z",
+      "minute": 1.9,
+      "videoTime": {
+        "part": 1,
+        "at": "01:55",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "THE CASTLE HAS FALLEN THE BONE GUARD TAKES THE CASTLE Skeleton Warrior DOWN TIME 0:48 KILLS 9 HP LEFT 220 DAMAGE 2965 HITS 142 ACCURACY 73% Continue Leave the Event",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:49:54.302Z",
+      "minute": 2.8,
+      "videoTime": {
+        "part": 1,
+        "at": "02:45",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:49:57.265Z",
+      "minute": 2.8,
+      "videoTime": {
+        "part": 1,
+        "at": "02:48",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#endEventPickOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#endEventPickOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:51:01.270Z",
+      "minute": 3.9,
+      "videoTime": {
+        "part": 1,
+        "at": "03:52",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#endEventPickOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:51:05.265Z",
+      "minute": 3.9,
+      "videoTime": {
+        "part": 1,
+        "at": "03:56",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "FIGHT 1 · ASGARD WON 2 FELL · 0 KNOCKED OUT · 57s Drax FALLEN Deadpool FALLEN TIME 0:57 KILLS 6 HP LEFT 317 DAMAGE 21523 HITS 906 ACCURACY 100% Continue Leave the Event",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:52:04.270Z",
+      "minute": 4.9,
+      "videoTime": {
+        "part": 1,
+        "at": "04:55",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:52:09.263Z",
+      "minute": 5,
+      "videoTime": {
+        "part": 1,
+        "at": "05:00",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:52:22.264Z",
+      "minute": 5.2,
+      "videoTime": {
+        "part": 1,
+        "at": "05:13",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": true,
+      "message": null,
+      "opened": [
+        "#pauseOverlay"
+      ],
+      "paused": true,
+      "screens": [
+        "#pauseOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:52:25.263Z",
+      "minute": 5.3,
+      "videoTime": {
+        "part": 1,
+        "at": "05:16",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#pauseOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:52:27.272Z",
+      "minute": 5.3,
+      "videoTime": {
+        "part": 1,
+        "at": "05:18",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "FIGHT 2 · WAKANDA WON 0 FELL · 0 KNOCKED OUT · 41s TIME 0:41 KILLS 6 HP LEFT 311 DAMAGE 27747 HITS 1056 ACCURACY 100% Continue Leave the Event",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:53:08.270Z",
+      "minute": 6,
+      "videoTime": {
+        "part": 1,
+        "at": "05:59",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:53:10.263Z",
+      "minute": 6,
+      "videoTime": {
+        "part": 1,
+        "at": "06:01",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": true,
+      "message": null,
+      "opened": [
+        "#pauseOverlay"
+      ],
+      "paused": true,
+      "screens": [
+        "#pauseOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:53:13.271Z",
+      "minute": 6.1,
+      "videoTime": {
+        "part": 1,
+        "at": "06:04",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "file": "07-53-54 bug - there is random guns and stuff there.json",
+      "note": "there is random guns and stuff there before the round starts",
+      "screenshot": "07-53-54 bug - there is random guns and stuff there.png",
+      "tag": "Looks wrong",
+      "target": "box at 16,97 size 589x808",
+      "type": "mark",
+      "at": "2026-11-08T12:53:54.201Z",
+      "minute": 6.8,
+      "videoTime": {
+        "part": 1,
+        "at": "06:45",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#pauseOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:53:59.265Z",
+      "minute": 6.8,
+      "videoTime": {
+        "part": 1,
+        "at": "06:50",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "FIGHT 3 · WAKANDA WON 0 FELL · 0 KNOCKED OUT · 52s TIME 0:52 KILLS 1 HP LEFT 277 DAMAGE 26232 HITS 1076 ACCURACY 100% Continue Leave the Event",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:54:51.271Z",
+      "minute": 7.7,
+      "videoTime": {
+        "part": 1,
+        "at": "07:42",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:54:52.263Z",
+      "minute": 7.7,
+      "videoTime": {
+        "part": 1,
+        "at": "07:43",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "FIGHT 4 · WAKANDA WON 1 FELL · 1 KNOCKED OUT · 46s Ant-Man FALLEN Captain America KNOCKED OUT TIME 0:46 KILLS 2 HP LEFT 308 DAMAGE 30327 HITS 1181 ACCURACY 100% Continue Leave the Event",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:55:41.269Z",
+      "minute": 8.5,
+      "videoTime": {
+        "part": 1,
+        "at": "08:32",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:55:42.263Z",
+      "minute": 8.6,
+      "videoTime": {
+        "part": 1,
+        "at": "08:33",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "FIGHT 5 · WAKANDA WON 3 FELL · 3 KNOCKED OUT · 39s Captain America KNOCKED OUT The Thing FALLEN Black Panther FALLEN Thor FALLEN Gamora KNOCKED OUT Groot · Stormbreaker KNOCKED OUT TIME 0:39 KILLS 2 …",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:56:23.271Z",
+      "minute": 9.2,
+      "videoTime": {
+        "part": 1,
+        "at": "09:14",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:56:35.265Z",
+      "minute": 9.4,
+      "videoTime": {
+        "part": 1,
+        "at": "09:26",
+        "file": "07-47-09 playtest video part 1.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": "FINAL STAGE CLEARED 0 FELL · 0 KNOCKED OUT · 57s TIME 0:57 KILLS 3 HP LEFT 303 DAMAGE 21280 HITS 1001 ACCURACY 100% Continue Leave the Event",
+      "opened": [
+        "#messageOverlay"
+      ],
+      "paused": false,
+      "screens": [
+        "#messageOverlay"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T12:57:34.281Z",
+      "minute": 10.4,
+      "videoTime": {
+        "part": 2,
+        "at": "00:25",
+        "file": "07-47-09 playtest video part 2.mp4"
+      }
+    },
+    {
+      "closed": [
+        "#messageOverlay"
+      ],
+      "inFight": false,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:57:35.272Z",
+      "minute": 10.4,
+      "videoTime": {
+        "part": 2,
+        "at": "00:26",
+        "file": "07-47-09 playtest video part 2.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": true,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:58:19.275Z",
+      "minute": 11.2,
+      "videoTime": {
+        "part": 2,
+        "at": "01:10",
+        "file": "07-47-09 playtest video part 2.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [],
+      "paused": false,
+      "screens": [],
+      "type": "screen",
+      "at": "2026-11-08T12:58:37.267Z",
+      "minute": 11.5,
+      "videoTime": {
+        "part": 2,
+        "at": "01:28",
+        "file": "07-47-09 playtest video part 2.mp4"
+      }
+    },
+    {
+      "level": "warn",
+      "message": "Doom Event QTE TypeError: Cannot read properties of null (reading 't')\n    at drawQte (file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/end-event.js?v=10:4821:21)\n    at frame (file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/end-event.js?v=10:",
+      "source": null,
+      "type": "error",
+      "at": "2026-11-08T12:59:11.188Z",
+      "minute": 12,
+      "videoTime": {
+        "part": 2,
+        "at": "02:02",
+        "file": "07-47-09 playtest video part 2.mp4"
+      }
+    },
+    {
+      "closed": [],
+      "inFight": false,
+      "message": null,
+      "opened": [
+        "#splashMenu"
+      ],
+      "paused": false,
+      "screens": [
+        "#splashMenu"
+      ],
+      "type": "screen",
+      "at": "2026-11-08T13:00:09.271Z",
+      "minute": 13,
+      "videoTime": {
+        "part": 2,
+        "at": "03:00",
+        "file": "07-47-09 playtest video part 2.mp4"
+      }
+    },
+    {
+      "text": "Screen recording stopped at the end of the playtest",
+      "type": "recording",
+      "at": "2026-11-08T13:00:55.412Z",
+      "minute": 13.8,
+      "videoTime": {
+        "part": 2,
+        "at": "03:46",
+        "file": null
+      }
+    },
+    {
+      "type": "end",
+      "at": "2026-11-08T13:00:55.419Z",
+      "minute": 13.8
+    }
+  ]
+}

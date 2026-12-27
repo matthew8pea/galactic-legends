@@ -1,0 +1,80 @@
+{
+  "report": "Bug report (marked the screen)",
+  "note": "there is random guns and stuff there before the round starts",
+  "tag": "Looks wrong",
+  "createdAt": "2026-11-08T12:53:54.201Z",
+  "localTime": "8 Nov 2026, 07:53:54",
+  "files": {
+    "screenshot": "07-53-54 bug - there is random guns and stuff there.png",
+    "closeup": "07-53-54 bug - there is random guns and stuff there closeup.png",
+    "save": "07-53-54 bug - there is random guns and stuff there save.json"
+  },
+  "screenshotNote": "The pink box in the screenshot (and the close-up) marks what this report is about.",
+  "target": {
+    "type": "area",
+    "rect": {
+      "x": 16,
+      "y": 97,
+      "w": 589,
+      "h": 808
+    },
+    "note": "Box drawn on the frozen screenshot, in page pixels."
+  },
+  "marked": {
+    "boxes": [
+      {
+        "x": 16,
+        "y": 97,
+        "w": 589,
+        "h": 808
+      }
+    ],
+    "space": "CSS pixels of the whole browser tab",
+    "tabSize": {
+      "w": 1652,
+      "h": 1017
+    }
+  },
+  "pausedTheFight": true,
+  "page": {
+    "url": "file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/index.html",
+    "title": "Galactic Legends",
+    "viewport": {
+      "w": 1652,
+      "h": 1017
+    },
+    "devicePixelRatio": 1.5,
+    "fullscreen": false,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+  },
+  "tabUrl": "file:///C:/Users/matth/Downloads/CCStudios%20Arcade/games/galactic%20legends/index.html",
+  "game": {
+    "files": {
+      "end-event.js": "10",
+      "game.js": "147",
+      "sprite-kit.js": "24",
+      "starfight.js": "8",
+      "styles.css": "51"
+    },
+    "inFight": true,
+    "message": null,
+    "paused": false,
+    "screens": []
+  },
+  "gameNote": "What the game showed when the screenshot was taken, before any pause.",
+  "errors": {
+    "totalSincePageLoad": 0,
+    "recent": []
+  },
+  "playtest": {
+    "startedAt": "2026-11-08T12:47:09.122Z",
+    "minutesIn": 6.8,
+    "videoTime": {
+      "part": 1,
+      "at": "06:45",
+      "file": null
+    },
+    "log": "07-47-09 playtest.md (written when the playtest ends)"
+  },
+  "extensionVersion": "1.0.0"
+}
